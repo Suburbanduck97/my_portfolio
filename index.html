@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="eng">
+<head>
+  <link rel="shortcut icon" href="icon/icon.png">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My portfolio - Ericsson</title>
+  <link rel="stylesheet" href="stylos.css">
+</head>
+<body>
+  <!-- Navbar -->
+  <header class="navbar">
+    <fig class="logo"><h1></h1></fig>
+
+    <nav>
+      <ul class="nav-links">
+        <li><a href="#home" class="active">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#tools">Tools</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+<!-- Hero Section -->
+<main>
+    <section id="home" class="hero">
+        <div class="hero-text">
+            <h1>Hi, <br> I'm <span>Ericsson dos Santos</span><br>Data Analyst</h1>
+            <p>click the button below to download my resume</p>
+            <a href="documents/Ericsson Dos Santos - Currículo.pdf" class="btn" title="Download" download>Download</a>
+        </div>
+        <div class="hero-image">
+            <figure class="image-wrapper">
+                <img src="images/perfil.png" alt="Foto do Desenvolvedor">
+            </figure>
+        </div>
+    </section>
+
+     <!-- About Section -->
+    <section id="about" class="about">
+        <div class="about-images">
+            <figure class="image-card">
+                <img src="images/SENAI.png" alt="Foto 1">
+            </figure>
+            <figure class="image-card">
+                <img src="images/Unijorge.png" alt="Foto 2">
+            </figure>
+            <figure class="image-card">
+                <img src="images/programando.png" alt="Foto 3">
+            </figure>
+        </div>
+
+        <article class="about-text">
+            <h2>About <span>Me</span></h2>
+            <h3>Data Analyst!</h3>
+            <p>
+            Hi, my name is Ericsson dos Santos, I'm 20 years old, and I'm a Data Analyst.
+            I've been studying <strong>Systems Development</strong> at SENAI Dendezeiros  
+            and <Strong>Computer Science</Strong> at Jorge Amado University (Unijorge). 
+            I really enjoy Data Science and intend to specialize further in this area so that 
+            I can eventually work as a <strong>Data Scientist</strong> using <strong>Machine Learning e</strong>
+            and <Strong>IA.</Strong>
+            </p>
+            <a href="#contact" class="btn">Read More</a>
+          </article>
+    </section>
+
+   <!-- Tools Section -->
+    <section id="tools" class="tools">
+        <div class="section-title">
+            <h2>My <span>Tools</span></h2>
+        </div>
+
+        <div class="tools-container">
+            <div class="tool-card">
+            <div class="icon">💻</div>
+                <h3>PYTHON</h3>
+            <p>I work with <strong>ETL (Extract, Transform, and Load) </strong> procedures and <strong>statistics for data using Python</strong>. I frequently use libraries like <strong>Numpy, Pandas, and Matplotlib</strong>.</p>
+            <a href="https://wa.me/5571983197931?text=Olá Ericsson, tudo bem? Gostaria de fazer um orçamento para um serviço de dados com a linguagem Python." class="btn" target="_blank">Request</a>
+        </div>
+
+        <div class="tool-card">
+            <div class="icon">📊</div>
+                <h3>EXCEL / POWER BI</h3>
+                <p>
+                  I work with data processing and <strong>dashboard creation using Excel and Power BI</strong> tools.
+                  I frequently use <strong>DAX functions</strong> to speed up the analysis process.
+                </p>
+                <a href="https://wa.me/5571983197931?text=Olá Ericsson, tudo bem? Gostaria de fazer um orçamento para um serviço de tratamento de dados e dashboards em Excel ou Power BI." class="btn" target="_blank">Request</a>
+            </div>
+
+            <div class="tool-card">
+                <div class="icon">🎲</div>
+                <h3>SQL</h3>
+                <p>
+                  I work with <strong>DQL (Data Query Language)</strong> procedures in SQL databases. Among these, I frequently use <strong>MySQL, SQL Server, and PostgreSQL</strong> in my projects.</p>
+                <a href="https://wa.me/5571983197931?text=Olá Ericsson, tudo bem? Gostaria de fazer um orçamento para um serviço de DQL." class="btn" target="_blank">Request</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="projects">
+        <div class="section-title">
+            <h2>Latest <span>Projects</span></h2>
+        </div>
+
+        <div class="projects-container">
+          <a href="https://www.linkedin.com/posts/ericsson-dos-santos-139552306_sql-anaerlisededados-dataanalytics-activity-7358952139248852992-292y?utm_source=share&utm_medium=member_desktop&rcm=ACoAAE4I_z0B9jUBEZ9U8AhzCWYOZ1OKBABW_ew" target="_blank"    class="project-card">
+            <img src="images/Dashboard - Ecomerce.jpg" alt="Project 1">
+          </a>
+
+          <a href="https://www.linkedin.com/posts/ericsson-dos-santos-139552306_analisededados-powerbi-excel-activity-7365130543811780609-_McC?utm_source=share&utm_medium=member_desktop&rcm=ACoAAE4I_z0B9jUBEZ9U8AhzCWYOZ1OKBABW_ew" target="_blank" class="project-card">
+            <img src="images/dashboard.png" alt="Project 2">
+          </a>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+  <section id="contact" class="contact">
+    <div class="section-title">
+      <h2>Contact <span>Me!</span></h2>
+    </div>
+
+    <form class="contact-form" action="https://formsubmit.co/ericssonsantos24@gmail.com" method="POST" target="_blank">
+      <div class="form-row">
+        <input type="text" placeholder="Full Name" name="name" required>
+      </div>
+      <div class="form-row">
+        <input type="tel" name="number" placeholder="Mobile Number" required>
+        <input type="email" placeholder="Your Email" name="email">
+      </div>
+      <textarea placeholder="Your Message" rows="6" name="text" required></textarea>
+      <button type="submit" class="btn">Send Message</button>
+    </form>
+  </section>
+</main>
+
+  <!-- Footer com ícones -->
+  <footer>
+    <div class="social-icons">
+      <a href="https://www.linkedin.com/in/ericsson-dos-santos-139552306?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app" target="_blank"><img src="images/logo linkedin portfolio.png" alt="LinkedIn" title="Linkedin"></a>
+      <a href="https://www.instagram.com/erics_santos1?igsh=MW16amE5amQzOHIxZA==" target="_blank"><img src="images/logo insta.png" alt="Instagram" title="Instagram"></a>
+      <a href="https://github.com/Suburbanduck97?tab=overview&from=2025-09-01&to=2025-09-06" target="_blank"><img src="images/github logo.png" alt="GitHub" title="GitHub"></a>
+    </div>
+    <p>Todos os direitos reservados ©</p>
+  </footer>
+
+  <div class="whats">
+    <a href="https://wa.me/5571983197931?text=Olá Ericsson, tudo bem?" target="_blank">
+      <img src="images/wpp logo.png" alt="wpp-logo" alt="Fale comigo pelo WhatsApp" title="WhatsApp">
+    </a>
+  </div>
+
+  <script src="scripts.js"></script>
+</body>
+</html>
